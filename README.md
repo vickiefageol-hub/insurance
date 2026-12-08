@@ -13,7 +13,7 @@ A static website (plain HTML + CSS, no build step) for Vickie Fageol Insurance, 
 In **Settings → Pages → Custom domain**, enter your domain (for example `www.vickiefageolinsurance.com`), then add the DNS records GitHub shows you at your domain registrar. Tick **Enforce HTTPS** once it's available.
 
 ## Contact form
-The form on `contact.html` sends messages to **vickiefageolinsurance@gmail.com** through FormSubmit (free, no account needed).
+The form on `contact.html` sends messages to **vickie@vickiefageolinsurance.com** through FormSubmit (free, no account needed).
 **The first time someone submits it**, FormSubmit sends a one-time activation email to that inbox. Click the link in it, and every message after that will arrive normally.
 
 ## Booking
