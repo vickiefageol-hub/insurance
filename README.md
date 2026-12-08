@@ -39,5 +39,5 @@ Brand colors live at the top of `styles.css` under `:root` — sapphire blue (`-
 
 ## Changing the phone number later
 The phone number appears on every page in two forms. Use your editor's **Find & Replace in all files** (or GitHub's web editor file by file):
-- `619-997-6291` → your new number as it should display
-- `+16199976291` → your new number as digits with +1 (this powers the tap-to-call links)
+- `855-807-9508` → your new number as it should display
+- `+18558079508` → your new number as digits with +1 (this powers the tap-to-call links)
