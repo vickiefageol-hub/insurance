@@ -255,6 +255,7 @@ tbody tr:nth-child(even) { background: #fbf9f3; }
 .form textarea { min-height: 130px; resize: vertical; }
 .consent { display: flex; gap: .7rem; align-items: flex-start; font-size: .88rem; color: var(--muted); }
 .consent input { width: auto; margin-top: .3rem; }
+.sms-consent { display: grid; gap: .8rem; }
 .form-note { font-size: .82rem; color: var(--muted); }
 .form-status { display: none; padding: 1rem; border-radius: 10px; background: #eef4ff; color: var(--navy-900); border-left: 4px solid var(--sapphire); }
 
